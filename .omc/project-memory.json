@@ -1,0 +1,99 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776530575915,
+  "projectRoot": "D:\\UIT\\HK2-2025-2026\\SE101\\CTF-MCP-main\\CTF-MCP-main",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "ctf_mcp": {
+      "path": "ctf_mcp",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1776530575874,
+      "keyFiles": [
+        "server.py",
+        "__init__.py"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 8,
+      "lastAccessed": 1776530575875,
+      "keyFiles": [
+        "conftest.py",
+        "test_crypto.py",
+        "test_forensics.py",
+        "test_misc.py",
+        "test_pwn.py"
+      ]
+    },
+    "ctf_mcp\\utils": {
+      "path": "ctf_mcp\\utils",
+      "purpose": "Utility functions",
+      "fileCount": 4,
+      "lastAccessed": 1776530575876,
+      "keyFiles": [
+        "helpers.py",
+        "security.py",
+        "timeout.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "ctf_mcp\\server.py",
+      "accessCount": 3,
+      "lastAccessed": 1776530775870,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 2,
+      "lastAccessed": 1776530763203,
+      "type": "directory"
+    }
+  ],
+  "userDirectives": []
+}

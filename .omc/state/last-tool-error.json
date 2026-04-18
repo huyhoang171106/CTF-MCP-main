@@ -1,0 +1,7 @@
+{
+  "tool_name": "mcp__plugin_context-mode_context-mode__ctx_execute",
+  "tool_input_preview": "{\"language\":\"python\",\"code\":\"import inspect\\nimport sys\\nfrom pathlib import Path\\nsys.path.insert(0, str(Path('D:/UIT/HK2-2025-2026/SE101/CTF-MCP-main/CTF-MCP-main').resolve()))\\ntry:\\n    from mcp.s...",
+  "error": "Exit code: 9009\n\nstdout:\n\n\nstderr:\nPython was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.",
+  "timestamp": "2026-04-18T16:44:06.431Z",
+  "retry_count": 1
+}
